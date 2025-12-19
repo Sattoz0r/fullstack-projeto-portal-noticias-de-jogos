@@ -22,14 +22,15 @@ font: var(--text-span);
 }
 
 #featured {
-img {
+grid-area: featured;
+  img {
 height: 100%;
 object-fit: cover;
 
 }
 
 .card {
-  border-radius: 4px;
+  border-radius: 4%;
 overflow: hidden;
   position: relative;
   &::before {
@@ -67,7 +68,7 @@ margin-top: 8px;
 }
 
 #weekly {
-  
+  grid-area: weekly;
   &>div {
     grid-template-columns: repeat(4, 292px);
 }
@@ -88,6 +89,40 @@ margin-top: 8px;
 font-weight: 800;
 }
 
+}
+
+}
+
+#drafts {
+grid-area: drafts;
+img { 
+width: 176px;
+object-fit: cover;
+  }
+}
+
+h3 {
+margin-block: 8px 4px;
+
+}
+
+aside {
+grid-area: aside;
+
+}
+
+#more {
+margin-top: 32px;
+
+  h3 {
+  margin-top: 8px;
+}
+
+
+  img {
+  width: 72px; 
+  aspect-ratio: 1/1;
+  object-fit: cover;
 }
 
 }
